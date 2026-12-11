@@ -1,4 +1,8 @@
 github.com/go-ruby-nokogiri/nokogiri v0.0.0-20260916095731-6d8e6e6bb882 h1:IRzl4AesG7uv2cyj5gSnd68W5uGadRCqRUeIf8TWGfY=
 github.com/go-ruby-nokogiri/nokogiri v0.0.0-20260916095731-6d8e6e6bb882/go.mod h1:AA4iSU3ERuIUo3dkozNL/pL0VjVtAf5PDkSaJNLD9mc=
+github.com/go-ruby-nokogiri/nokogiri v0.0.0-20261211211122-4159a0ed1eae h1:0oPkzg/eTo8+HZ78JY2cLlWChjuad/x9I/SAs/XpQTs=
+github.com/go-ruby-nokogiri/nokogiri v0.0.0-20261211211122-4159a0ed1eae/go.mod h1:7jUVPgxjP5x58Jmd7A6ZQf7jcU/TGE4BDiQvtY2OZY0=
 golang.org/x/net v0.62.0 h1:18ELalfM5+XNRwzM2nYqXsZQ9ByS1uhj2O/U7+5jqRY=
 golang.org/x/net v0.62.0/go.mod h1:WgDCOTH8iwtB66T4/GfI94AHo/hhdb7Hah9NDseQfiI=
+golang.org/x/net v0.65.0 h1:NiZK95UyWpPSIeZVsl5H2z+a8qIkbdgqW0FklA2Bpmw=
+golang.org/x/net v0.65.0/go.mod h1:ZX1VKpGHFtZWlJzoohc4zR6CQMLvEsAdDFWxAOLWRwQ=
