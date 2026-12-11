@@ -2,6 +2,6 @@ module github.com/go-ruby-xslt/xslt
 
 go 1.27.1
 
-require github.com/go-ruby-nokogiri/nokogiri v0.0.0-20260916095731-6d8e6e6bb882
+require github.com/go-ruby-nokogiri/nokogiri v0.0.0-20261211211122-4159a0ed1eae
 
-require golang.org/x/net v0.62.0 // indirect
+require golang.org/x/net v0.65.0 // indirect
